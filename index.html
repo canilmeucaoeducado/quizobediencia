@@ -167,6 +167,11 @@ window.addEventListener('load', function() {
 });
 </script>
 <!-- End Microsoft Clarity -->
+<!-- Clarity: etiqueta da pagina (filtrar por "pagina" e "origem" no painel) -->
+<script>
+window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)};
+(function(){var p=location.pathname.split("/").filter(Boolean)[0]||"raiz";clarity("set","pagina",p);var s=new URLSearchParams(location.search).get("utm_source");if(s)clarity("set","origem",s);})();
+</script>
 </head>
 <body>
 <div class="page">
